@@ -20,7 +20,7 @@ How to compile project using Github Action and change the speed or pinout for yo
 
 6) Change pinout (`-DDATA_PIN=`**2** `-DCLOCK_PIN=`**0**) to desired pinout. `-DCLOCK_PIN` is used only for SPI leds, not for sk6812 or ws2812b.
 
-7) Save changes
+7) Save changes (at the bottom of the page)
 
 ![obraz](https://user-images.githubusercontent.com/69086569/205495228-c1ca6647-16d4-4dea-a309-47a96b96a738.png)
 
