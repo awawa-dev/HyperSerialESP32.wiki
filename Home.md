@@ -46,5 +46,6 @@
 
 ---
 
-![obraz](https://user-images.githubusercontent.com/69086569/205495660-214ca594-e1a4-4cbf-89d0-a5784a04c94c.png)
+![205495660-214ca594-e1a4-4cbf-89d0-a5784a04c94c](https://user-images.githubusercontent.com/69086569/226194356-8c46b0e3-3c07-4b84-adfa-33cf25114e1c.png)
+
 
