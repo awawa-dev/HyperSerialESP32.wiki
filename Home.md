@@ -1,6 +1,6 @@
 # How to compile project using Github Action and change the speed or pinout for your board.  
 
-## To use latest version of HyperSerialESP32, you need latest HyperHDR v19 beta 2 development version or newer. You have been warned.
+## To use latest version of HyperSerialESP32, you need latest HyperHDR v19 or newer and follow the steps in the order.
 
 1) Fork the project. You will commit all changes to your forked repository.
 
