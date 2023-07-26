@@ -1,6 +1,6 @@
 # How to compile project using Github Action and change the speed or pinout for your board.  
 
-## To use latest version of HyperSerialESP32, you need latest HyperHDR v19 or newer and to use Github Action to build a custom firmware follow the steps in the order.
+To use latest version of HyperSerialESP32, you need latest HyperHDR v19 or newer and to use Github Action to build a custom firmware follow the steps in the order.
 
 ## If you do not follow the correct order given in the instructions, the Github Action may not trigger after saving changes to the configuration file.
 
